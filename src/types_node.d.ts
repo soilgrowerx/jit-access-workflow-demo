@@ -1,0 +1,16 @@
+declare module 'node:test' {
+  export default function test(name: string, fn: () => void | Promise<void>): void;
+}
+declare module 'node:assert/strict' {
+  const assert: {
+    equal(actual: unknown, expected: unknown, msg?: string): void;
+    deepEqual(actual: unknown, expected: unknown, msg?: string): void;
+    ok(value: unknown, msg?: string): void;
+    match(value: string, regexp: RegExp, msg?: string): void;
+  };
+  export default assert;
+}
+declare const console: {
+  log(...args: unknown[]): void;
+  error(...args: unknown[]): void;
+};

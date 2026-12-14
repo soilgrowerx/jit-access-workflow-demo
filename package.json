@@ -1,0 +1,15 @@
+{
+  "name": "jit-access-workflow-demo",
+  "version": "1.0.0",
+  "description": "Deterministic TypeScript JIT access, RBAC policy enforcement, approval gates, TTL revocation, and JSONL audit engine.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:pages": "tsc -p tsconfig.pages.json && node scripts/build_pages_bundle.mjs",
+    "test": "npm run build && node --test dist/tests/jit_workflow.test.js",
+    "demo": "npm run build && node dist/src/demo_cli.js"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
